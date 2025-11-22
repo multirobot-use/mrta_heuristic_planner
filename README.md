@@ -5,6 +5,16 @@ This repository addresses a MRTA problem for heterogeneous teams. All code is wr
 For a complete description of the problem and the algorithms, you can read our related publications: 
 
 ```bibtex
+@ARTICLE{calvo_tro25,
+  author={Calvo, Alvaro and Capitan, Jesus},
+  journal={IEEE Transactions on Robotics}, 
+  title={Heterogeneous Multirobot Task Allocation for Long-Endurance Missions in Dynamic Scenarios}, 
+  year={2025},
+  volume={41},
+  number={},
+  pages={6494-6513},
+  doi={10.1109/TRO.2025.3626651}
+  }
 @inproceedings{calvo_icra24,
   address = {Yokohama, Japan},
   author = {Calvo, Alvaro and Capitan, Jesus},
